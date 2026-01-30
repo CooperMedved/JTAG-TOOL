@@ -1,0 +1,4 @@
+pyftdi
+tk
+numpy
+matplotlib
